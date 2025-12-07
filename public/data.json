@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "title": "Email server downtime",
+    "description": "The main email server went offline at 02:30 AM EST, affecting all internal and external communication.",
+    "customer": "Global Corp",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-09-24T10:00:00Z"
+  },
+  {
+    "id": 2,
+    "title": "CRM software bug",
+    "description": "A bug is preventing new customer entries from being saved in the CRM system.",
+    "customer": "Innovate Solutions",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-09-24T11:15:00Z"
+  },
+  {
+    "id": 3,
+    "title": "Website login issue",
+    "description": "Users are unable to log in to the company website after the recent security update.",
+    "customer": "Tech Pioneers",
+    "priority": "High",
+    "status": "Closed",
+    "createdAt": "2025-09-24T12:30:00Z"
+  },
+  {
+    "id": 4,
+    "title": "Network printer setup",
+    "description": "Request to set up a new network printer for the marketing department.",
+    "customer": "Marketing Solutions",
+    "priority": "Low",
+    "status": "In Progress",
+    "createdAt": "2025-09-24T13:45:00Z"
+  },
+  {
+    "id": 5,
+    "title": "Password reset for user 'j.smith'",
+    "description": "User 'j.smith' has requested a password reset for their account.",
+    "customer": "Future Enterprises",
+    "priority": "Low",
+    "status": "Closed",
+    "createdAt": "2025-09-24T14:50:00Z"
+  },
+  {
+    "id": 6,
+    "title": "Database connection error",
+    "description": "Application 'FinanceApp' is failing to connect to the main database, resulting in data retrieval errors.",
+    "customer": "Financial Partners",
+    "priority": "Critical",
+    "status": "In Progress",
+    "createdAt": "2025-09-24T15:20:00Z"
+  },
+  {
+    "id": 7,
+    "title": "New user account creation",
+    "description": "A new employee in the HR department requires a new user account with access to shared drives.",
+    "customer": "HR Management",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-09-24T16:05:00Z"
+  },
+  {
+    "id": 8,
+    "title": "VPN access not working",
+    "description": "Several remote employees are reporting that their VPN connection is consistently dropping.",
+    "customer": "Remote Connect Ltd.",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-09-24T17:10:00Z"
+  },
+  {
+    "id": 9,
+    "title": "Software license renewal",
+    "description": "Reminder to renew the annual license for the graphic design software suite.",
+    "customer": "Creative Designs Inc.",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2025-09-24T18:00:00Z"
+  },
+  {
+    "id": 10,
+    "title": "Performance degradation on web server",
+    "description": "The main company website is experiencing slow load times, especially during peak hours.",
+    "customer": "Web Solutions Inc.",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-09-24T19:30:00Z"
+  }
+ 
+]
